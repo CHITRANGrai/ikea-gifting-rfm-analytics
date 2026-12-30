@@ -1,0 +1,7 @@
+.env
+data/
+__pycache__/
+*.pyc
+presentation/preview/
+_build_charts.py
+_build_pptx.py
